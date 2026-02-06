@@ -1,0 +1,20 @@
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+
+public class PerformingDragAndDropCapitalsToCountries {
+	public static void main(String[] args) {
+		WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get("file:///C:/Users/DELL/Downloads/DragDrop%20(1).html");
+	    Actions actions = new Actions(driver);
+	    for(int i = 0;i<=7;i++)
+	    {
+	    	WebElement capital = driver.findElement(By.id("box"+i));
+	    	WebElement countries = driver.findElement(By.id("box10"+i));
+	    	actions.dragAndDrop(capital, country).perform();
+	    }
+	}
+
+}

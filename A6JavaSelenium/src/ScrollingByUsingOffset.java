@@ -1,0 +1,14 @@
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+
+public class ScrollingByUsingOffset {
+	  driver.manage().window().maximize();
+	  WebDriver driver = new ChromeDriver();
+	  driver.get("https://demowebshop.tricentis.com/");
+		
+		Actions actions = new Actions(driver);
+		actions.scrollByAmount(0, 300).perform();
+	}
+
+}
